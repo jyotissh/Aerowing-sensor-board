@@ -1,0 +1,151 @@
+(footprint "1pin_jumper_header"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3bfce81f-8496-469e-9ae7-385a8dd9c9be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "1pin_jumper_header"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97b76f72-ab32-4a59-bedb-134f6128cb52")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccd3a75b-d2a5-41d9-a0b8-082b8a9c9658")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b65fa44a-1170-4acd-b7df-b4b109b15480")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -2)
+		(end 2 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0e214c20-f3c5-401e-8e79-59d6acaf1435")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6cdb2660-bb50-4502-9287-e54222aa19e2")
+	)
+	(fp_line
+		(start 2 -2)
+		(end 2 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a9ad91c-c011-4d3f-84f7-fb0380b672fb")
+	)
+	(fp_line
+		(start 2 0)
+		(end 0 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "65e4236a-511e-4def-9e97-8bcdc8810649")
+	)
+	(fp_rect
+		(start 0 -2)
+		(end 2 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "185c1f66-d644-4ac0-8115-3f41f50c5402")
+	)
+	(pad "1" thru_hole roundrect
+		(at 1 -1)
+		(size 1.27 1.27)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "d882960f-e584-43dd-bd37-16d1b7549c82")
+	)
+	(zone
+		(layer "F.SilkS")
+		(uuid "0226e689-2f19-48f6-955c-8a8289d71475")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0 -2) (xy 2 -2) (xy 2 0) (xy 0 0)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
